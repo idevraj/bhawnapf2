@@ -1,0 +1,17 @@
+.footer {
+  padding: 40px 24px;
+  text-align: center;
+  background: var(--bg);
+}
+
+.text {
+  font-family: var(--font-body);
+  font-size: 10px;
+  color: var(--muted);
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.text:last-child {
+  margin-bottom: 0;
+}

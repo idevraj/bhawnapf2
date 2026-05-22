@@ -1,0 +1,64 @@
+.section {
+  padding: 60px 0;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+.marqueeContainer {
+  background: var(--surface);
+  border-top: 1px solid var(--neon-pink);
+  border-bottom: 1px solid var(--neon-pink);
+  overflow: hidden;
+  white-space: nowrap;
+  display: flex;
+  margin-bottom: 16px;
+  padding: 12px 0;
+}
+
+.marqueeContainer:last-child {
+  margin-bottom: 0;
+}
+
+.marqueeTrackLeft {
+  display: flex;
+  animation: scrollLeft 20s linear infinite;
+}
+
+.marqueeTrackRight {
+  display: flex;
+  animation: scrollRight 20s linear infinite;
+}
+
+.skillItem {
+  font-family: var(--font-body);
+  font-size: 11px;
+  text-transform: uppercase;
+  color: var(--white);
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.star {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-33.33%, 0, 0);
+  }
+}
+
+@keyframes scrollRight {
+  0% {
+    transform: translate3d(-33.33%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
